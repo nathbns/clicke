@@ -113,4 +113,14 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+Copyright © 2025–2026 Nathan Ben Soussan.
+
+Clické is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License, version 3 or (at your option) any later version. See [LICENSE](LICENSE).
+
+In short: you can use, study, change and share Clické. Anyone who distributes it, changed or not, must do so under the same license and with the full source code.
+
+Versions up to 4.0.0 were released under the MIT License.
+
+### Name and logo
+
+The license covers the code, not the Clické name or its logo. Forks are welcome under another name and with another icon, but they may not be published or sold as Clické.

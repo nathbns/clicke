@@ -5,7 +5,7 @@ default-members = ["crates/clicke"]
 
 [workspace.package]
 edition = "2024"
-license = "MIT"
+license = "GPL-3.0-or-later"
 version = "4.0.0"
 
 # Rune is pre-release: every Rune line (dependency and patches) is pinned to the same `dev` rev.
