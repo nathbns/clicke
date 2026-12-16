@@ -328,8 +328,12 @@ pub fn video_path(name: &str) -> Option<PathBuf> {
     let file = format!("{name}.mov");
     let exe = std::env::current_exe().ok();
     let bundled = exe.as_deref().and_then(|e| e.parent()?.parent().map(|c| c.join("Resources").join(&file)));
-    let source = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("assets/films").join(&file);
-    bundled.into_iter().chain([source]).find(|p| p.is_file())
+    // Only debug builds know the source folder: a release binary doesn't carry this Mac's paths.
+    #[cfg(debug_assertions)]
+    let source = Some(PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("assets/films").join(&file));
+    #[cfg(not(debug_assertions))]
+    let source: Option<PathBuf> = None;
+    bundled.into_iter().chain(source).find(|p| p.is_file())
 }
 
 /// A film playing in a loop, muted; with Reduce Motion, one still frame.

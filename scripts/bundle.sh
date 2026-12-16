@@ -82,11 +82,20 @@ PROFILE_ARGS=()
 # MACOSX_DEPLOYMENT_TARGET stays unset: setting it would rebuild every crate apart from plain
 # `cargo build`; LSMinimumSystemVersion is what keeps the app off older systems.
 
+# A public build doesn't carry this Mac's paths (they'd show the user name): its source paths
+# are remapped, in a target directory of its own so the everyday builds keep their cache.
+TARGET_DIR="${CARGO_TARGET_DIR:-$ROOT/target}"
+if [[ $OFFICIAL == 1 ]]; then
+    TARGET_DIR="$ROOT/target/official"
+    export CARGO_TARGET_DIR="$TARGET_DIR"
+    export CARGO_ENCODED_RUSTFLAGS="--remap-path-prefix=$HOME=~"$'\x1f'"--remap-path-prefix=$ROOT=/clicke"
+fi
+
 build_for() {
     local target="$1"
     cargo build -p clicke --target "$target" ${PROFILE_ARGS[@]+"${PROFILE_ARGS[@]}"} \
         || fail "The build failed for $target."
-    echo "$ROOT/target/$target/$PROFILE/clicke"
+    echo "$TARGET_DIR/$target/$PROFILE/clicke"
 }
 
 step "Building ($PROFILE)"
@@ -99,7 +108,7 @@ if [[ $UNIVERSAL == 1 ]]; then
     lipo -create "$ARM" "$INTEL" -output "$BINARY"
 else
     cargo build -p clicke ${PROFILE_ARGS[@]+"${PROFILE_ARGS[@]}"} || fail "The build failed."
-    BINARY="$ROOT/target/$PROFILE/clicke"
+    BINARY="$TARGET_DIR/$PROFILE/clicke"
 fi
 [[ -x "$BINARY" ]] || fail "No binary at $BINARY."
 info "$(lipo -archs "$BINARY") · $(du -h "$BINARY" | cut -f1)"

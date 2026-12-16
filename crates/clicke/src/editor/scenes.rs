@@ -45,6 +45,8 @@ pub const SCENES: &[(&str, fn(&mut Clicke))] = &[
     ("studio-tour", |s| studio_tour(s, Step::Modes)),
     ("studio-tour-inspector", |s| studio_tour(s, Step::Inspector)),
     ("studio-tour-export", |s| studio_tour(s, Step::Export)),
+    // The website's films: the Studio on the images listed in $CLICKE_SCENE_IMAGES.
+    ("site", site),
 ];
 
 /// Makes a scene's document (`None`: no document open).
@@ -116,6 +118,22 @@ fn studio_text(s: &mut Clicke) {
     s.editor.is_open = true;
     let mut tx = Tx::default();
     modes::select(s, ModeId::TEXT, modes::Start::default(), &mut tx);
+}
+
+/// The Studio on the images listed in `CLICKE_SCENE_IMAGES` (paths split by `:`), opened as
+/// captures are (default look); the demo image without them. The website's films start here.
+fn site(s: &mut Clicke) {
+    let paths = std::env::var("CLICKE_SCENE_IMAGES").unwrap_or_default();
+    let mut images: Vec<Bitmap> = paths
+        .split(':')
+        .filter(|p| !p.is_empty())
+        .filter_map(|p| clicke_mac::import::load_file(std::path::Path::new(p)).ok())
+        .collect();
+    if images.is_empty() {
+        images.push(demo_image(720, 450, 2.0, 0));
+    }
+    set_session(s, Some(demo(images, |_| {})), 1_765_700_000_000);
+    s.editor.is_open = true;
 }
 
 /// The editor's tour at `step`, after the welcome guide's first capture.
