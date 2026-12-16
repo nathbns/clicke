@@ -1,0 +1,16 @@
+[package]
+name = "clicke-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clické's platform-free model: settings, styles, documents, geometry. No GPU, no AppKit."
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+regex = "1"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+
+[lints]
+workspace = true

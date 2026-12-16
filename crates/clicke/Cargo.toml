@@ -1,0 +1,22 @@
+[package]
+name = "clicke"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clické: screenshots, made beautiful. The Rune app."
+
+[dependencies]
+rune = { workspace = true }
+rune-kit = { workspace = true }
+rune-theme-opencode = { workspace = true }
+clicke-core = { workspace = true }
+clicke-mac = { workspace = true }
+clicke-ai = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+
+[build-dependencies]
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

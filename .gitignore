@@ -103,5 +103,14 @@ Temporary Items
 dmg_temp/
 *.dmg
 
-# Claude Code local data (agent worktrees, settings)
+# Claude Code local data (agent worktrees, builds, plans, settings)
 .claude/
+
+# Local settings and keys: never committed
+Config/Local.xcconfig
+*.private
+*.p8
+*.p12
+*.pem
+*.key
+target/

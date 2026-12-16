@@ -1,0 +1,44 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+default-members = ["crates/clicke"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "4.0.0"
+
+# Rune is pre-release: every Rune line (dependency and patches) is pinned to the same `dev` rev.
+# To bump: read `git show <rev>:Cargo.toml` in Rune and align this list with its [patch.crates-io].
+[workspace.dependencies]
+rune = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e", default-features = false }
+# OpenCode's design language (tokens, Inter + IBM Plex Mono, icons) as a rune-kit theme.
+rune-theme-opencode = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+clicke-core = { path = "crates/clicke-core" }
+clicke-mac = { path = "crates/clicke-mac" }
+clicke-ai = { path = "crates/clicke-ai" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[patch.crates-io]
+winit = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+sctk-adwaita = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+parley_engine = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+wgpu-hal = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+naga = { git = "https://github.com/anomalyco/rune", rev = "0e988b0e7bc0f449b7cfe67303786c0209634c3e" }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+unused_must_use = "deny"
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+# The document model renders wallpapers and blurs backgrounds on the CPU: optimized in dev builds too.
+[profile.dev.package.clicke-core]
+opt-level = 2

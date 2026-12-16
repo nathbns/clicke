@@ -1,0 +1,7095 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "“%@” can’t be found. Choose another folder." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« %@ » est introuvable. Choisissez un autre dossier."
+          }
+        }
+      }
+    },
+    "“%@” couldn’t be added." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« %@ » n’a pas pu être ajouté."
+          }
+        }
+      }
+    },
+    "“%@” has too many pixels to be edited." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« %@ » contient trop de pixels pour être modifié."
+          }
+        }
+      }
+    },
+    "“%@” Isn’t an Image" : {
+      "comment" : "Toast: a file that isn't an image was opened",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« %@ » n’est pas une image"
+          }
+        }
+      }
+    },
+    "%@ %lld" : {
+      "comment" : "A found item and its number in the list, e.g. “Email address 2”",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ %2$lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ %2$lld"
+          }
+        }
+      }
+    },
+    "%@ can’t be used. Include ⌘, ⌥ or ⌃, or use a function key." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’utiliser %@. Incluez ⌘, ⌥ ou ⌃, ou utilisez une touche de fonction."
+          }
+        }
+      }
+    },
+    "%@ Help" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aide %@"
+          }
+        }
+      }
+    },
+    "%@ is already used for “%@”." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ is already used for “%2$@”."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ est déjà utilisé pour « %2$@ »."
+          }
+        }
+      }
+    },
+    "%@ is used by another app. Choose a different shortcut." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ est utilisé par une autre app. Choisissez un autre raccourci."
+          }
+        }
+      }
+    },
+    "%@ is used by macOS. Choose a different shortcut, or turn it off in System Settings > Keyboard > Keyboard Shortcuts." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ est utilisé par macOS. Choisissez un autre raccourci ou désactivez-le dans Réglages Système > Clavier > Raccourcis clavier."
+          }
+        }
+      }
+    },
+    "%@ shortcut" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccourci « %@ »"
+          }
+        }
+      }
+    },
+    "%@, %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@, %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%lld Characters" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld caractères"
+          }
+        }
+      }
+    },
+    "%lld of %lld hidden" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$lld of %2$lld hidden"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld sur %2$lld masqués"
+          }
+        }
+      }
+    },
+    "%lld Words" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld mots"
+          }
+        }
+      }
+    },
+    "^[%lld Code](inflect: true)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "^[%lld code](inflect: true)"
+          }
+        }
+      }
+    },
+    "A background, a frame, a shadow: pick them in the editor and see the result as you go." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un fond, un cadre, une ombre : choisissez-les dans l’éditeur et voyez le résultat en direct."
+          }
+        }
+      }
+    },
+    "About %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À propos de %@"
+          }
+        }
+      }
+    },
+    "Activities in progress show in any case." : {
+      "comment" : "A description of how activities in progress show in the notch.",
+      "isCommentAutoGenerated" : true
+    },
+    "Actual Size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille réelle"
+          }
+        }
+      }
+    },
+    "Add" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter"
+          }
+        }
+      }
+    },
+    "Add a middle color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une couleur intermédiaire"
+          }
+        }
+      }
+    },
+    "Add an image as a new layer" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une image dans un nouveau calque"
+          }
+        }
+      }
+    },
+    "Add Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une image"
+          }
+        }
+      }
+    },
+    "Add Middle Color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter une couleur intermédiaire"
+          }
+        }
+      }
+    },
+    "Add to Calendar…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter au calendrier…"
+          }
+        }
+      }
+    },
+    "Add to Contacts…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajouter aux contacts…"
+          }
+        }
+      }
+    },
+    "Added as a New Layer" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutée en tant que nouveau calque"
+          }
+        }
+      }
+    },
+    "Added as New Layers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ajoutées en tant que nouveaux calques"
+          }
+        }
+      }
+    },
+    "Address" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse"
+          }
+        }
+      }
+    },
+    "Advanced Options" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Options avancées"
+          }
+        }
+      }
+    },
+    "Advanced Settings…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglages avancés…"
+          }
+        }
+      }
+    },
+    "After capture" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Après la capture"
+          }
+        }
+      }
+    },
+    "AI" : {
+      "comment" : "Badge on AI-generated text (FR: IA)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IA"
+          }
+        }
+      }
+    },
+    "AI-generated" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Généré par l’IA"
+          }
+        }
+      }
+    },
+    "All %lld hidden" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tous masqués (%lld)"
+          }
+        }
+      }
+    },
+    "Allow Clické to Record Your Screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser Clické à enregistrer votre écran"
+          }
+        }
+      }
+    },
+    "Allow Screen Recording…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autoriser l’enregistrement de l’écran…"
+          }
+        }
+      }
+    },
+    "Allowed" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisé"
+          }
+        }
+      }
+    },
+    "Amount" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Montant"
+          }
+        }
+      }
+    },
+    "Analyzing…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Analyse en cours…"
+          }
+        }
+      }
+    },
+    "Angle" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angle"
+          }
+        }
+      }
+    },
+    "Angular" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Angulaire"
+          }
+        }
+      }
+    },
+    "Anyone with this code can generate your sign-in codes. It’s hidden here and copied without being kept by clipboard managers." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toute personne disposant de ce code peut générer vos codes de connexion. Il est masqué ici et copié sans être conservé par les gestionnaires de presse-papiers."
+          }
+        }
+      }
+    },
+    "Anyone with this code may be able to use what it protects. It’s hidden here and copied without being kept by clipboard managers." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toute personne disposant de ce code pourrait utiliser ce qu’il protège. Il est masqué ici et copié sans être conservé par les gestionnaires de presse-papiers."
+          }
+        }
+      }
+    },
+    "Apply" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appliquer"
+          }
+        }
+      }
+    },
+    "Apply Style to All" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appliquer à tous"
+          }
+        }
+      }
+    },
+    "Apply the crop (Return)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appliquer le recadrage (Retour)"
+          }
+        }
+      }
+    },
+    "Applying" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquage en cours"
+          }
+        }
+      }
+    },
+    "Applying…" : {
+      "comment" : "Shown while an editor mode puts its work in the image",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Application…"
+          }
+        }
+      }
+    },
+    "Apps use %@ for menu commands. Choose a different shortcut." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les apps utilisent %@ pour des commandes de menu. Choisissez un autre raccourci."
+          }
+        }
+      }
+    },
+    "Area %lld" : {
+      "comment" : "An area marked by hand, in the list of marked areas",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone %lld"
+          }
+        }
+      }
+    },
+    "Area selection, scrolling capture, pinned screenshots and smart redaction." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélection de zone, capture défilante, captures épinglées et masquage intelligent."
+          }
+        }
+      }
+    },
+    "Aspect Ratio" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
+          }
+        }
+      }
+    },
+    "Aurora" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aurore"
+          }
+        }
+      }
+    },
+    "Authenticator Export" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportation d’authentificateur"
+          }
+        }
+      }
+    },
+    "Auto" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto"
+          }
+        }
+      }
+    },
+    "Auto: fits the images at full resolution" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Auto : s’adapte aux images en pleine résolution"
+          }
+        }
+      }
+    },
+    "Aztec Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Aztec"
+          }
+        }
+      }
+    },
+    "Back" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retour"
+          }
+        }
+      }
+    },
+    "Back to the open document" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Revenir au document ouvert"
+          }
+        }
+      }
+    },
+    "Background" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrière-plan"
+          }
+        }
+      }
+    },
+    "Background Effects" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effets d’arrière-plan"
+          }
+        }
+      }
+    },
+    "Background, frame, shadow and canvas size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrière-plan, cadre, ombre et taille du canevas"
+          }
+        }
+      }
+    },
+    "Backgrounds" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrière-plans"
+          }
+        }
+      }
+    },
+    "Bank Transfer" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Virement bancaire"
+          }
+        }
+      }
+    },
+    "Barcode" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code-barres"
+          }
+        }
+      }
+    },
+    "Beneficiary" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bénéficiaire"
+          }
+        }
+      }
+    },
+    "Black" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noir"
+          }
+        }
+      }
+    },
+    "Black fill" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remplissage noir"
+          }
+        }
+      }
+    },
+    "Blaze" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flamme"
+          }
+        }
+      }
+    },
+    "Blend through a third color in the middle" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fondu par une troisième couleur au milieu"
+          }
+        }
+      }
+    },
+    "Bloom" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Éclosion"
+          }
+        }
+      }
+    },
+    "Blur" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flou"
+          }
+        }
+      }
+    },
+    "Blurred" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flou"
+          }
+        }
+      }
+    },
+    "Blurred or pixelated text can sometimes be recovered. For passwords and keys, use Solid." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Un texte flouté ou pixelisé peut parfois être reconstitué. Pour les mots de passe et les clés, utilisez « Plein »."
+          }
+        }
+      }
+    },
+    "Border" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bordure"
+          }
+        }
+      }
+    },
+    "Border Color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur de bordure"
+          }
+        }
+      }
+    },
+    "Borealis" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aurore boréale"
+          }
+        }
+      }
+    },
+    "Brightness" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luminosité"
+          }
+        }
+      }
+    },
+    "Bring All to Front" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout ramener au premier plan"
+          }
+        }
+      }
+    },
+    "Bring the selected layer to the front" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer le calque sélectionné au premier plan"
+          }
+        }
+      }
+    },
+    "Bring to Front" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer au premier plan"
+          }
+        }
+      }
+    },
+    "Call" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appeler"
+          }
+        }
+      }
+    },
+    "Can’t Open Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir l’image"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        }
+      }
+    },
+    "Cancel (Esc)" : {
+      "comment" : "Tooltip of the Cancel button of a tool in progress",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler (Échap)"
+          }
+        }
+      }
+    },
+    "Cancelled" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annulé"
+          }
+        }
+      }
+    },
+    "Candy" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bonbon"
+          }
+        }
+      }
+    },
+    "Canvas" : {
+      "comment" : "Crop aspect ratio: the canvas size's ratio",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canevas"
+          }
+        }
+      }
+    },
+    "Canvas (%@)" : {
+      "comment" : "Crop aspect ratio: the canvas size's ratio, e.g. Canvas (4:5)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Canevas (%@)"
+          }
+        }
+      }
+    },
+    "Canvas Size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille du canevas"
+          }
+        }
+      }
+    },
+    "Canvas Sizes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tailles de canevas"
+          }
+        }
+      }
+    },
+    "Capture" : {
+      "comment" : "Tools menu section: tools that capture the screen their own way",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture"
+          }
+        }
+      }
+    },
+    "Capture any part of your screen with one shortcut." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturez n’importe quelle partie de l’écran d’un seul raccourci."
+          }
+        }
+      }
+    },
+    "Capture anything, make it beautiful and share it in seconds." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturez n’importe quoi, sublimez-le et partagez-le en quelques secondes."
+          }
+        }
+      }
+    },
+    "Capture Area" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturer une zone"
+          }
+        }
+      }
+    },
+    "Capture Full Screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturer tout l’écran"
+          }
+        }
+      }
+    },
+    "Capture in One Shortcut" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturez d’un seul raccourci"
+          }
+        }
+      }
+    },
+    "Capture Text" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturer le texte"
+          }
+        }
+      }
+    },
+    "Capture Text %@ copies the text of any area." : {
+      "comment" : "Welcome window; the argument is the tool's shortcut, e.g. ⌥⇧1",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« Capturer le texte » (%@) copie le texte de n’importe quelle zone."
+          }
+        }
+      }
+    },
+    "Capture Text copies the text of any area." : {
+      "comment" : "Welcome window",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« Capturer le texte » copie le texte de n’importe quelle zone."
+          }
+        }
+      }
+    },
+    "Capture Window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capturer une fenêtre"
+          }
+        }
+      }
+    },
+    "Card number" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numéro de carte"
+          }
+        }
+      }
+    },
+    "Card numbers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numéros de carte"
+          }
+        }
+      }
+    },
+    "Center Layers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Centrer les calques"
+          }
+        }
+      }
+    },
+    "Change Shortcuts…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier les raccourcis…"
+          }
+        }
+      }
+    },
+    "Check for updates automatically" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher automatiquement les mises à jour"
+          }
+        }
+      }
+    },
+    "Check for Updates…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher les mises à jour…"
+          }
+        }
+      }
+    },
+    "Choose" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir"
+          }
+        }
+      }
+    },
+    "Choose a background image." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez une image d’arrière-plan."
+          }
+        }
+      }
+    },
+    "Choose a zoom" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir le zoom"
+          }
+        }
+      }
+    },
+    "Choose a zoom level" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir un niveau de zoom"
+          }
+        }
+      }
+    },
+    "Choose a zoom level (⌘+, ⌘−, ⌘0, ⌘9)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir un niveau de zoom (⌘+, ⌘−, ⌘0, ⌘9)"
+          }
+        }
+      }
+    },
+    "Choose Capture Area in the menu bar and select an area. The capture goes straight to the top of your screen." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez Capturer une zone dans la barre des menus et sélectionnez une zone. La capture file directement en haut de votre écran."
+          }
+        }
+      }
+    },
+    "Choose Folder…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir un dossier…"
+          }
+        }
+      }
+    },
+    "Choose Image…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir une image…"
+          }
+        }
+      }
+    },
+    "Choose images to add to the canvas." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez les images à ajouter au canevas."
+          }
+        }
+      }
+    },
+    "Choose the shape of the crop" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir la forme du recadrage"
+          }
+        }
+      }
+    },
+    "Choose where Clické saves your screenshots." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisissez où Clické enregistre vos captures d’écran."
+          }
+        }
+      }
+    },
+    "Choose…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choisir…"
+          }
+        }
+      }
+    },
+    "Citrus" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrumes"
+          }
+        }
+      }
+    },
+    "Clear" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clair"
+          }
+        }
+      }
+    },
+    "Clear All" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout effacer"
+          }
+        }
+      }
+    },
+    "Clear shortcut" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effacer le raccourci"
+          }
+        }
+      }
+    },
+    "Click a shortcut, then type the new key combination. Press Delete to turn it off, or Escape to cancel." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur un raccourci, puis tapez la nouvelle combinaison de touches. Appuyez sur Supprimer pour le désactiver ou sur Échap pour annuler."
+          }
+        }
+      }
+    },
+    "Click a shortcut, then type the new key combination. Press Delete to turn it off, or Escape to cancel. Shortcuts for tools are in Tools." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur un raccourci, puis tapez la nouvelle combinaison de touches. Appuyez sur Supprimer pour le désactiver ou sur Échap pour annuler. Les raccourcis des outils se trouvent dans l’onglet Outils."
+          }
+        }
+      }
+    },
+    "Click an image on the canvas to change its frame, shadow and position." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur une image du canevas pour modifier son cadre, son ombre et sa position."
+          }
+        }
+      }
+    },
+    "Click an image on the canvas to edit its style." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur une image dans le canevas pour modifier son style."
+          }
+        }
+      }
+    },
+    "Click Capture Area, then select an area. It opens in the editor, with a quick tour." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez sur Capturer une zone, puis sélectionnez une zone. La capture s’ouvre dans l’éditeur, avec une visite rapide."
+          }
+        }
+      }
+    },
+    "Click to edit the screenshot, or drag it into another app." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez pour modifier la capture d’écran ou faites-la glisser vers une autre app."
+          }
+        }
+      }
+    },
+    "Click to record a new shortcut." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cliquez pour définir un nouveau raccourci."
+          }
+        }
+      }
+    },
+    "Clické %@ at %@" : {
+      "comment" : "Default file name of a capture: date, then time",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Clické %1$@ at %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické %1$@ à %2$@"
+          }
+        }
+      }
+    },
+    "Clické can capture the contents of your screen." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické peut capturer le contenu de votre écran."
+          }
+        }
+      }
+    },
+    "Clické can now capture your screen." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické peut maintenant capturer votre écran."
+          }
+        }
+      }
+    },
+    "Clické couldn’t save to “%@”. The folder may have been moved, or Clické may not have permission to write to it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické n’a pas pu enregistrer dans « %@ ». Le dossier a peut-être été déplacé, ou Clické n’a peut-être pas l’autorisation d’y écrire."
+          }
+        }
+      }
+    },
+    "Clické Editor" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Éditeur Clické"
+          }
+        }
+      }
+    },
+    "Clické needs Screen Recording permission to take screenshots. Turn on Clické in System Settings > Privacy & Security > Screen & System Audio Recording. macOS may ask you to quit and reopen Clické." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické a besoin de l’autorisation d’enregistrement de l’écran pour prendre des captures d’écran. Activez Clické dans Réglages Système > Confidentialité et sécurité > Enregistrement de l’écran et des sons du système. macOS peut vous demander de quitter puis de rouvrir Clické."
+          }
+        }
+      }
+    },
+    "Clické needs this permission to capture your screen. After allowing it, macOS may ask you to reopen Clické." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické a besoin de cette autorisation pour capturer votre écran. Une fois l’accès autorisé, macOS peut vous demander de rouvrir Clické."
+          }
+        }
+      }
+    },
+    "Clické needs your approval in System Settings to open at login." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické a besoin de votre approbation dans Réglages Système pour se lancer à l’ouverture de session."
+          }
+        }
+      }
+    },
+    "Clické stays available from its icon in the menu bar." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické reste accessible depuis son icône dans la barre des menus."
+          }
+        }
+      }
+    },
+    "Close" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermer"
+          }
+        }
+      }
+    },
+    "Close the Open Sheet and Try Again" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fermez la fenêtre ouverte, puis réessayez"
+          }
+        }
+      }
+    },
+    "close windows" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "fermer les fenêtres"
+          }
+        }
+      }
+    },
+    "Cobalt" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cobalt"
+          }
+        }
+      }
+    },
+    "Collapsed" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduit"
+          }
+        }
+      }
+    },
+    "Collections" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Collections"
+          }
+        }
+      }
+    },
+    "Color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur"
+          }
+        }
+      }
+    },
+    "Color %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur %lld"
+          }
+        }
+      }
+    },
+    "Colors" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleurs"
+          }
+        }
+      }
+    },
+    "Community" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Communautaire"
+          }
+        }
+      }
+    },
+    "Contact" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Contact"
+          }
+        }
+      }
+    },
+    "Contact Card" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fiche de contact"
+          }
+        }
+      }
+    },
+    "Continue" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Continuer"
+          }
+        }
+      }
+    },
+    "Copied" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copié"
+          }
+        }
+      }
+    },
+    "Copied %@" : {
+      "comment" : "Tool result bar: what was copied, e.g. “12 Lines”",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copié : %@"
+          }
+        }
+      }
+    },
+    "Copied and Saved to “%@”" : {
+      "comment" : "Toast after a capture: folder name",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture copiée et enregistrée dans « %@ »"
+          }
+        }
+      }
+    },
+    "Copied Link" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien copié"
+          }
+        }
+      }
+    },
+    "Copied to Clipboard" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copié dans le presse-papiers"
+          }
+        }
+      }
+    },
+    "Copies every code except passwords and other secrets" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie tous les codes, sauf les mots de passe et autres secrets"
+          }
+        }
+      }
+    },
+    "Copies the text of an area of the screen, without keeping the image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copie le texte d’une zone de l’écran, sans conserver l’image"
+          }
+        }
+      }
+    },
+    "Copy" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier"
+          }
+        }
+      }
+    },
+    "copy a screenshot of an area" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "copier une capture d’écran d’une zone"
+          }
+        }
+      }
+    },
+    "copy a screenshot of the screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "copier une capture de l’écran entier"
+          }
+        }
+      }
+    },
+    "Copy All" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout copier"
+          }
+        }
+      }
+    },
+    "Copy All Text" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier tout le texte"
+          }
+        }
+      }
+    },
+    "Copy all the text found in the image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier tout le texte détecté dans l’image"
+          }
+        }
+      }
+    },
+    "Copy as %@" : {
+      "comment" : "Tooltip of a format chip in the tool result bar: the format, e.g. Markdown",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier en %@"
+          }
+        }
+      }
+    },
+    "Copy IBAN" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier l’IBAN"
+          }
+        }
+      }
+    },
+    "Copy Network Name" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier le nom du réseau"
+          }
+        }
+      }
+    },
+    "Copy Password" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier le mot de passe"
+          }
+        }
+      }
+    },
+    "Copy Setup Link" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier le lien de configuration"
+          }
+        }
+      }
+    },
+    "Copy the image to the clipboard (⌘C)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier l’image dans le presse-papiers (⌘C)"
+          }
+        }
+      }
+    },
+    "Copy the image, send it to an app, or save it as a file. You can also drag the picture at the bottom of the panel." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copiez l’image, envoyez-la vers une app ou enregistrez-la dans un fichier. Vous pouvez aussi faire glisser l’aperçu en bas du panneau."
+          }
+        }
+      }
+    },
+    "Copy to clipboard" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier dans le presse-papiers"
+          }
+        }
+      }
+    },
+    "Copy, Share, Export" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Copier, partager, exporter"
+          }
+        }
+      }
+    },
+    "Corner Radius" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rayon des coins"
+          }
+        }
+      }
+    },
+    "Corners" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coins"
+          }
+        }
+      }
+    },
+    "Cotton Candy" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barbe à papa"
+          }
+        }
+      }
+    },
+    "Couldn’t apply the changes. Try again." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’appliquer les modifications. Réessayez."
+          }
+        }
+      }
+    },
+    "Couldn’t Capture the Screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de capturer l’écran"
+          }
+        }
+      }
+    },
+    "Couldn’t Change Login Item" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de modifier le lancement à l’ouverture de session"
+          }
+        }
+      }
+    },
+    "Couldn’t Complete “%@”" : {
+      "comment" : "Toast when a tool fails unexpectedly: the tool’s name",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de terminer « %@ »"
+          }
+        }
+      }
+    },
+    "Couldn’t Copy the Link" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de copier le lien"
+          }
+        }
+      }
+    },
+    "Couldn’t Copy the Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de copier la capture d’écran"
+          }
+        }
+      }
+    },
+    "Couldn’t Copy the Text" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de copier le texte"
+          }
+        }
+      }
+    },
+    "Couldn’t Open “%@”" : {
+      "comment" : "Toast: an image file couldn't be read",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir « %@ »"
+          }
+        }
+      }
+    },
+    "Couldn’t Open the File" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir le fichier"
+          }
+        }
+      }
+    },
+    "Couldn’t Open the Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir la capture d’écran"
+          }
+        }
+      }
+    },
+    "Couldn’t read the text in this image." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lire le texte de cette image."
+          }
+        }
+      }
+    },
+    "Couldn’t Save the Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’enregistrer la capture d’écran"
+          }
+        }
+      }
+    },
+    "Crop" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrer"
+          }
+        }
+      }
+    },
+    "Crop and Select Text" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrer et sélectionner le texte"
+          }
+        }
+      }
+    },
+    "Crop Area" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone de recadrage"
+          }
+        }
+      }
+    },
+    "Crop size" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille du recadrage"
+          }
+        }
+      }
+    },
+    "Crop the image (⌘K)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrer l’image (⌘K)"
+          }
+        }
+      }
+    },
+    "Crop the selected image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrer l’image sélectionnée"
+          }
+        }
+      }
+    },
+    "Crop the selected image (⌘K)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrer l’image sélectionnée (⌘K)"
+          }
+        }
+      }
+    },
+    "Cropped" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recadrée"
+          }
+        }
+      }
+    },
+    "Custom color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur personnalisée"
+          }
+        }
+      }
+    },
+    "Custom Color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur personnalisée"
+          }
+        }
+      }
+    },
+    "Custom rule match" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correspondance de règle personnalisée"
+          }
+        }
+      }
+    },
+    "Custom rule matches" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Correspondances de règles personnalisées"
+          }
+        }
+      }
+    },
+    "Cut" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couper"
+          }
+        }
+      }
+    },
+    "Dark" : {
+      "comment" : "A collection of generated backgrounds",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sombre"
+          }
+        }
+      }
+    },
+    "Dark Window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenêtre sombre"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer"
+          }
+        }
+      }
+    },
+    "Delete Layer" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le calque"
+          }
+        }
+      }
+    },
+    "Delete the selected area (⌫)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer la zone sélectionnée (⌫)"
+          }
+        }
+      }
+    },
+    "Delete the selected layer (⌫)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer le calque sélectionné (⌫)"
+          }
+        }
+      }
+    },
+    "Desktop" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bureau"
+          }
+        }
+      }
+    },
+    "Desktop Wallpaper" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fond d’écran du bureau"
+          }
+        }
+      }
+    },
+    "Discard" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abandonner"
+          }
+        }
+      }
+    },
+    "Discard Redactions?" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abandonner le masquage ?"
+          }
+        }
+      }
+    },
+    "Do Nothing" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne rien faire"
+          }
+        }
+      }
+    },
+    "Do you want to save the changes you made to this screenshot?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voulez-vous enregistrer les modifications apportées à cette capture d’écran ?"
+          }
+        }
+      }
+    },
+    "Document" : {
+      "comment" : "Studio sidebar section showing the open document",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Document"
+          }
+        }
+      }
+    },
+    "Don’t Save" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne pas enregistrer"
+          }
+        }
+      }
+    },
+    "Don’t Show" : {
+      "comment" : "Tools settings: the tool isn't in the status menu",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne pas afficher"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "Drag across the image to hide an area." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser le pointeur sur l’image pour masquer une zone."
+          }
+        }
+      }
+    },
+    "Drag over the image to hide an area, or click Find Sensitive Information." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser le pointeur sur l’image pour masquer une zone, ou cliquez sur « Rechercher les informations sensibles »."
+          }
+        }
+      }
+    },
+    "Drag over the image to hide an area. Marked areas are listed here." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser sur l’image pour masquer une zone. Les zones repérées sont listées ici."
+          }
+        }
+      }
+    },
+    "Drag the handles on the image, or use the arrow keys to move the frame (⇧ for 10 pixels)." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser les poignées sur l’image, ou utilisez les touches fléchées pour déplacer le cadre (⇧ pour 10 pixels)."
+          }
+        }
+      }
+    },
+    "Drag the image to Finder, Mail, Messages or any other app" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser l’image vers le Finder, Mail, Messages ou une autre app"
+          }
+        }
+      }
+    },
+    "Drag to Export" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glisser pour exporter"
+          }
+        }
+      }
+    },
+    "Drag to export the image to another app." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faites glisser pour exporter l’image vers une autre app."
+          }
+        }
+      }
+    },
+    "Dune" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dune"
+          }
+        }
+      }
+    },
+    "Edit" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier"
+          }
+        }
+      }
+    },
+    "Edit Clipboard Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier l’image du presse-papiers"
+          }
+        }
+      }
+    },
+    "Edit Last Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifier la dernière capture"
+          }
+        }
+      }
+    },
+    "Edit Your Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Modifiez votre capture"
+          }
+        }
+      }
+    },
+    "Effects" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Effets"
+          }
+        }
+      }
+    },
+    "Email" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "E-mail"
+          }
+        }
+      }
+    },
+    "Email address" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse e-mail"
+          }
+        }
+      }
+    },
+    "Email Address" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse e-mail"
+          }
+        }
+      }
+    },
+    "Email addresses" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresses e-mail"
+          }
+        }
+      }
+    },
+    "Email addresses, phone numbers, card numbers, keys, and links with secrets. The text is read on this Mac." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresses e-mail, numéros de téléphone, numéros de carte, clés et liens contenant des secrets. Le texte est lu sur ce Mac."
+          }
+        }
+      }
+    },
+    "Ember" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Braise"
+          }
+        }
+      }
+    },
+    "Ends" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fin"
+          }
+        }
+      }
+    },
+    "enter full screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "activer le mode plein écran"
+          }
+        }
+      }
+    },
+    "Enter Full Screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activer le mode plein écran"
+          }
+        }
+      }
+    },
+    "eSIM Activation Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code d’activation eSIM"
+          }
+        }
+      }
+    },
+    "Event" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Événement"
+          }
+        }
+      }
+    },
+    "Every capture and recording in your history will be deleted from this Mac, favorites included. This can’t be undone." : {
+      "comment" : "A message displayed in a confirmation alert for clearing the user's history.",
+      "isCommentAutoGenerated" : true
+    },
+    "Every capture in your history will be deleted from this Mac, favorites included. This can’t be undone." : {
+      "comment" : "A message displayed in a confirmation alert for clearing the user's history.",
+      "isCommentAutoGenerated" : true
+    },
+    "Expanded" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Développé"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exportation"
+          }
+        }
+      }
+    },
+    "Export…" : {
+      "comment" : "Toolbar button that saves the edited image as a file",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Exporter…"
+          }
+        }
+      }
+    },
+    "Exported image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image exportée"
+          }
+        }
+      }
+    },
+    "Face" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visage"
+          }
+        }
+      }
+    },
+    "Faces" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Visages"
+          }
+        }
+      }
+    },
+    "File" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fichier"
+          }
+        }
+      }
+    },
+    "Fill color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur de remplissage"
+          }
+        }
+      }
+    },
+    "Find and hide email addresses, phone numbers, card numbers, keys, and other sensitive information. Text is recognized on this Mac." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher et masquer les adresses e-mail, numéros de téléphone, numéros de carte, clés et autres informations sensibles. La reconnaissance du texte s’effectue sur ce Mac."
+          }
+        }
+      }
+    },
+    "Find it in the notch and drag it into any app." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retrouvez-la dans l’encoche et glissez-la dans n’importe quelle app."
+          }
+        }
+      }
+    },
+    "Find Sensitive Information" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher les informations sensibles"
+          }
+        }
+      }
+    },
+    "Finding sensitive information" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recherche des informations sensibles en cours"
+          }
+        }
+      }
+    },
+    "Fit Image" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selon l’image"
+          }
+        }
+      }
+    },
+    "Fits the images" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapté aux images"
+          }
+        }
+      }
+    },
+    "force quit apps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "forcer les apps à quitter"
+          }
+        }
+      }
+    },
+    "Format" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format"
+          }
+        }
+      }
+    },
+    "Format:" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Format :"
+          }
+        }
+      }
+    },
+    "Found ^[%lld item](inflect: true), all already hidden. Review the image to make sure nothing was missed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické a trouvé ^[%lld élément](inflect: true), mais tout est déjà masqué. Vérifiez l’image pour vous assurer que rien n’a été oublié."
+          }
+        }
+      }
+    },
+    "Found ^[%lld item](inflect: true). Review the image to make sure nothing was missed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické a trouvé ^[%lld élément](inflect: true). Vérifiez l’image pour vous assurer que rien n’a été oublié."
+          }
+        }
+      }
+    },
+    "Frame" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cadre"
+          }
+        }
+      }
+    },
+    "Frames" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cadres"
+          }
+        }
+      }
+    },
+    "Free" : {
+      "comment" : "Crop aspect ratio: no constraint",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Libre"
+          }
+        }
+      }
+    },
+    "Frosted" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Givré"
+          }
+        }
+      }
+    },
+    "General" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Général"
+          }
+        }
+      }
+    },
+    "Generated by AI" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Généré par l’IA"
+          }
+        }
+      }
+    },
+    "Generated by AI. It may contain errors." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Généré par l’IA. Le contenu peut comporter des erreurs."
+          }
+        }
+      }
+    },
+    "Get Started" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Commencer"
+          }
+        }
+      }
+    },
+    "Give every layer the frame, corners and shadow of the selected one" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Donner à tous les calques le cadre, les coins et l’ombre du calque sélectionné"
+          }
+        }
+      }
+    },
+    "Glacier" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glacier"
+          }
+        }
+      }
+    },
+    "Glass" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verre"
+          }
+        }
+      }
+    },
+    "Gradient" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dégradé"
+          }
+        }
+      }
+    },
+    "Gradients" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dégradés"
+          }
+        }
+      }
+    },
+    "Grain" : {
+      "comment" : "A collection of generated backgrounds (grainy gradients)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Grain"
+          }
+        }
+      }
+    },
+    "Graphite" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Graphite"
+          }
+        }
+      }
+    },
+    "Gray" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gris"
+          }
+        }
+      }
+    },
+    "Gray fill" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remplissage gris"
+          }
+        }
+      }
+    },
+    "Haze" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brume"
+          }
+        }
+      }
+    },
+    "Help" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aide"
+          }
+        }
+      }
+    },
+    "Hidden" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masqué"
+          }
+        }
+      }
+    },
+    "Hidden area %lld, %@" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Hidden area %1$lld, %2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone masquée %1$lld, %2$@"
+          }
+        }
+      }
+    },
+    "Hide" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer"
+          }
+        }
+      }
+    },
+    "Hide %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer %@"
+          }
+        }
+      }
+    },
+    "Hide all marked areas in the image" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer toutes les zones marquées de l’image"
+          }
+        }
+      }
+    },
+    "hide apps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "masquer les apps"
+          }
+        }
+      }
+    },
+    "Hide Inspector" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer l’inspecteur"
+          }
+        }
+      }
+    },
+    "Hide or show these items" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer ou afficher ces éléments"
+          }
+        }
+      }
+    },
+    "hide other apps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "masquer les autres apps"
+          }
+        }
+      }
+    },
+    "Hide Others" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer les autres"
+          }
+        }
+      }
+    },
+    "Hide sensitive information in the selected image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer les informations sensibles de l’image sélectionnée"
+          }
+        }
+      }
+    },
+    "Hide the inspector (⌥⌘I)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer l’inspecteur (⌥⌘I)"
+          }
+        }
+      }
+    },
+    "Hide the marked areas and go back to Style" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer les zones marquées et revenir à « Style »"
+          }
+        }
+      }
+    },
+    "Hide this item" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer cet élément"
+          }
+        }
+      }
+    },
+    "Horizontal tilt" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inclinaison horizontale"
+          }
+        }
+      }
+    },
+    "Horizontal Tilt" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inclinaison horizontale"
+          }
+        }
+      }
+    },
+    "How strongly the area is obscured" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Degré de masquage de la zone"
+          }
+        }
+      }
+    },
+    "IBAN" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IBAN"
+          }
+        }
+      }
+    },
+    "IBANs" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "IBAN"
+          }
+        }
+      }
+    },
+    "Identity detail" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information d’identité"
+          }
+        }
+      }
+    },
+    "Identity details" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informations d’identité"
+          }
+        }
+      }
+    },
+    "Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Image"
+          }
+        }
+      }
+    },
+    "Image size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille de l’image"
+          }
+        }
+      }
+    },
+    "Image Size" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille de l’image"
+          }
+        }
+      }
+    },
+    "Imported" : {
+      "comment" : "A collection of backgrounds: the images the user picked with Choose Image…",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importés"
+          }
+        }
+      }
+    },
+    "In Progress" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En cours"
+          }
+        }
+      }
+    },
+    "Ink" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Encre"
+          }
+        }
+      }
+    },
+    "Inspector" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inspecteur"
+          }
+        }
+      }
+    },
+    "Inspector Page" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Page de l’inspecteur"
+          }
+        }
+      }
+    },
+    "IP address" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse IP"
+          }
+        }
+      }
+    },
+    "IP addresses" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresses IP"
+          }
+        }
+      }
+    },
+    "Iris" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Iris"
+          }
+        }
+      }
+    },
+    "It would be %@, and exports are limited to 16,384 pixels per side and 200 megapixels. Reduce the padding or the size of the images, or choose a canvas size." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elle serait de %@, alors que les exportations sont limitées à 16 384 pixels par côté et 200 mégapixels. Réduisez la marge ou la taille des images, ou choisissez une taille de canevas."
+          }
+        }
+      }
+    },
+    "Key %u" : {
+      "comment" : "Shortcut key without a printable name: its key code",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Touche %u"
+          }
+        }
+      }
+    },
+    "Key or token" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clé d’accès"
+          }
+        }
+      }
+    },
+    "Keys and tokens" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clés et jetons"
+          }
+        }
+      }
+    },
+    "Lagoon" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lagon"
+          }
+        }
+      }
+    },
+    "Landscape" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Paysage"
+          }
+        }
+      }
+    },
+    "Later" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus tard"
+          }
+        }
+      }
+    },
+    "Launch at login" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lancer à l’ouverture de session"
+          }
+        }
+      }
+    },
+    "Lavender" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lavande"
+          }
+        }
+      }
+    },
+    "Layer %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calque %lld"
+          }
+        }
+      }
+    },
+    "Layers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Calques"
+          }
+        }
+      }
+    },
+    "Layout" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Disposition"
+          }
+        }
+      }
+    },
+    "Learn More…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "En savoir plus…"
+          }
+        }
+      }
+    },
+    "Leave the crop as it was (Esc)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laisser le recadrage inchangé (Échap)"
+          }
+        }
+      }
+    },
+    "Library" : {
+      "comment" : "Title of the Studio window while it shows the capture library",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bibliothèque"
+          }
+        }
+      }
+    },
+    "Light" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clair"
+          }
+        }
+      }
+    },
+    "Light Window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenêtre claire"
+          }
+        }
+      }
+    },
+    "Lilac" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lilas"
+          }
+        }
+      }
+    },
+    "Linear" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Linéaire"
+          }
+        }
+      }
+    },
+    "Lines as Shown" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lignes telles qu’affichées"
+          }
+        }
+      }
+    },
+    "Link" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien"
+          }
+        }
+      }
+    },
+    "Link with a secret" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien contenant un secret"
+          }
+        }
+      }
+    },
+    "Link with Credentials" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien contenant des identifiants"
+          }
+        }
+      }
+    },
+    "Links with secrets" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Liens contenant des secrets"
+          }
+        }
+      }
+    },
+    "Links, phone numbers and codes can be clicked." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les liens, numéros de téléphone et codes sont cliquables."
+          }
+        }
+      }
+    },
+    "Live Text" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte en direct"
+          }
+        }
+      }
+    },
+    "Location" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lieu"
+          }
+        }
+      }
+    },
+    "lock the screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "verrouiller l’écran"
+          }
+        }
+      }
+    },
+    "macOS" : {
+      "comment" : "A collection of backgrounds: the wallpapers installed with macOS",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS"
+          }
+        }
+      }
+    },
+    "macOS uses %@ to %@." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "macOS uses %1$@ to %2$@."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS utilise %1$@ pour %2$@."
+          }
+        }
+      }
+    },
+    "macOS uses %@ to %@. Choose a different shortcut." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "macOS uses %1$@ to %2$@. Choose a different shortcut."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS utilise %1$@ pour %2$@. Choisissez un autre raccourci."
+          }
+        }
+      }
+    },
+    "macOS will ask you once more for permission to record your screen. If an older “Clické” entry remains in System Settings > Privacy & Security > Screen & System Audio Recording, you can remove it with the – button." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "macOS vous demandera une nouvelle fois l’autorisation d’enregistrer votre écran. Si une ancienne entrée « Clické » subsiste dans Réglages Système > Confidentialité et sécurité > Enregistrement de l’écran et des sons du système, vous pouvez la supprimer avec le bouton –."
+          }
+        }
+      }
+    },
+    "Make It Beautiful" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sublimez vos captures"
+          }
+        }
+      }
+    },
+    "Make it look great with a background and a frame." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sublimez-la avec un fond et un cadre."
+          }
+        }
+      }
+    },
+    "Make It Look Right" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soignez le rendu"
+          }
+        }
+      }
+    },
+    "Marked Areas" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zones marquées"
+          }
+        }
+      }
+    },
+    "Meadow" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prairie"
+          }
+        }
+      }
+    },
+    "Menu bar" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre des menus"
+          }
+        }
+      }
+    },
+    "menu.edit" : {
+      "comment" : "Title of the Edit menu in the menu bar",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Edit"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Édition"
+          }
+        }
+      }
+    },
+    "menu.window.zoom" : {
+      "comment" : "Window menu item that zooms the window",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Zoom"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire/agrandir"
+          }
+        }
+      }
+    },
+    "Mesh" : {
+      "comment" : "A collection of generated backgrounds (mesh gradients)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Maillage"
+          }
+        }
+      }
+    },
+    "Message" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Message"
+          }
+        }
+      }
+    },
+    "Micro QR Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code Micro QR"
+          }
+        }
+      }
+    },
+    "Middle Color" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couleur du milieu"
+          }
+        }
+      }
+    },
+    "Midnight" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuit"
+          }
+        }
+      }
+    },
+    "Minimize" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minimiser"
+          }
+        }
+      }
+    },
+    "minimize windows" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "minimiser les fenêtres"
+          }
+        }
+      }
+    },
+    "Mint" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Menthe"
+          }
+        }
+      }
+    },
+    "Mode" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mode"
+          }
+        }
+      }
+    },
+    "Mono" : {
+      "comment" : "Name of a generated background (black and white)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mono"
+          }
+        }
+      }
+    },
+    "Monochrome" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Monochrome"
+          }
+        }
+      }
+    },
+    "More Tools" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autres outils"
+          }
+        }
+      }
+    },
+    "Moss" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mousse"
+          }
+        }
+      }
+    },
+    "move the focus to the next window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "déplacer la cible sur la fenêtre suivante"
+          }
+        }
+      }
+    },
+    "Move the images to the middle of the canvas" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer les images au centre du canevas"
+          }
+        }
+      }
+    },
+    "Name" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nom"
+          }
+        }
+      }
+    },
+    "Names" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noms"
+          }
+        }
+      }
+    },
+    "Nebula" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nébuleuse"
+          }
+        }
+      }
+    },
+    "Neon" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Néon"
+          }
+        }
+      }
+    },
+    "New areas" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouvelles zones"
+          }
+        }
+      }
+    },
+    "New Message" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nouveau message"
+          }
+        }
+      }
+    },
+    "New screenshots always open with the default style. Reset Style brings it back." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les nouvelles captures d’écran s’ouvrent toujours avec le style par défaut. « Réinitialiser le style » le rétablit."
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suivant"
+          }
+        }
+      }
+    },
+    "No background: the image stays transparent around the screenshots. JPEG files use white instead." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun arrière-plan : l’image reste transparente autour des captures d’écran. Les fichiers JPEG utilisent du blanc à la place."
+          }
+        }
+      }
+    },
+    "No Code Found" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun code trouvé"
+          }
+        }
+      }
+    },
+    "No Image on the Clipboard" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune image dans le presse-papiers"
+          }
+        }
+      }
+    },
+    "No Image Selected" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucune image sélectionnée"
+          }
+        }
+      }
+    },
+    "No Text Found" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun texte trouvé"
+          }
+        }
+      }
+    },
+    "Nocturne" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nocturne"
+          }
+        }
+      }
+    },
+    "None" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun"
+          }
+        }
+      }
+    },
+    "None hidden" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aucun masqué"
+          }
+        }
+      }
+    },
+    "Not hidden" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non masqué"
+          }
+        }
+      }
+    },
+    "Not Now" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plus tard"
+          }
+        }
+      }
+    },
+    "Notes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Notes"
+          }
+        }
+      }
+    },
+    "Nothing is hidden yet." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rien n’est encore masqué."
+          }
+        }
+      }
+    },
+    "Nothing sensitive found. Review the image to make sure." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické n’a rien trouvé de sensible. Vérifiez l’image par précaution."
+          }
+        }
+      }
+    },
+    "Obsidian" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Obsidienne"
+          }
+        }
+      }
+    },
+    "Ocean" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Océan"
+          }
+        }
+      }
+    },
+    "Offset" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Décalage"
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "OK"
+          }
+        }
+      }
+    },
+    "On Clipboard Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur l’image du presse-papiers"
+          }
+        }
+      }
+    },
+    "On Last Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sur la dernière capture"
+          }
+        }
+      }
+    },
+    "One Permission" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une seule autorisation"
+          }
+        }
+      }
+    },
+    "Only image files can be added to the canvas." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Seuls des fichiers image peuvent être ajoutés au canevas."
+          }
+        }
+      }
+    },
+    "Opacity" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opacité"
+          }
+        }
+      }
+    },
+    "Open Clické at login" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir Clické à l’ouverture de session"
+          }
+        }
+      }
+    },
+    "Open Editor" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir l’éditeur"
+          }
+        }
+      }
+    },
+    "Open Image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir une image"
+          }
+        }
+      }
+    },
+    "Open Image…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir une image…"
+          }
+        }
+      }
+    },
+    "Open Link" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir le lien"
+          }
+        }
+      }
+    },
+    "Open Login Items Settings" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir les réglages d’ouverture"
+          }
+        }
+      }
+    },
+    "Open System Settings" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir Réglages Système"
+          }
+        }
+      }
+    },
+    "Opens the screenshot in the editor right away." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvre directement la capture d’écran dans l’éditeur."
+          }
+        }
+      }
+    },
+    "Options" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Options"
+          }
+        }
+      }
+    },
+    "Orchid" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orchidée"
+          }
+        }
+      }
+    },
+    "Organization" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Société"
+          }
+        }
+      }
+    },
+    "Orientation" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orientation"
+          }
+        }
+      }
+    },
+    "Original" : {
+      "comment" : "Crop aspect ratio: the image's own ratio",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Original"
+          }
+        }
+      }
+    },
+    "Other item" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autre élément"
+          }
+        }
+      }
+    },
+    "Other items" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autres éléments"
+          }
+        }
+      }
+    },
+    "Padding" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marges"
+          }
+        }
+      }
+    },
+    "Padding & Position" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marges et position"
+          }
+        }
+      }
+    },
+    "Paper" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Papier"
+          }
+        }
+      }
+    },
+    "Password" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mot de passe"
+          }
+        }
+      }
+    },
+    "Passwords" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mots de passe"
+          }
+        }
+      }
+    },
+    "Paste" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coller"
+          }
+        }
+      }
+    },
+    "Pastel" : {
+      "comment" : "A collection of generated backgrounds",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pastel"
+          }
+        }
+      }
+    },
+    "Peach" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pêche"
+          }
+        }
+      }
+    },
+    "Pearl" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Perle"
+          }
+        }
+      }
+    },
+    "Permissions" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Autorisations"
+          }
+        }
+      }
+    },
+    "Phone" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Téléphone"
+          }
+        }
+      }
+    },
+    "Phone number" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numéro de téléphone"
+          }
+        }
+      }
+    },
+    "Phone Number" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numéro de téléphone"
+          }
+        }
+      }
+    },
+    "Phone numbers" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Numéros de téléphone"
+          }
+        }
+      }
+    },
+    "Pixelate" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixeliser"
+          }
+        }
+      }
+    },
+    "Pixelated" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pixellisé"
+          }
+        }
+      }
+    },
+    "Platforms" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plateformes"
+          }
+        }
+      }
+    },
+    "Play Sound" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écouter le son"
+          }
+        }
+      }
+    },
+    "Play sound after capture" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Émettre un son après la capture"
+          }
+        }
+      }
+    },
+    "Play sound when a tool takes a screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Émettre un son lorsqu’un outil prend une capture d’écran"
+          }
+        }
+      }
+    },
+    "Play the selected sound" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Écouter le son sélectionné"
+          }
+        }
+      }
+    },
+    "Portrait" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Portrait"
+          }
+        }
+      }
+    },
+    "Position" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Position"
+          }
+        }
+      }
+    },
+    "Postal address" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresse postale"
+          }
+        }
+      }
+    },
+    "Postal addresses" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adresses postales"
+          }
+        }
+      }
+    },
+    "Press %@ and select an area. The capture goes straight to the top of your screen." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyez sur %@ et sélectionnez une zone. La capture file directement en haut de votre écran."
+          }
+        }
+      }
+    },
+    "Press %@ in any app, or click Capture Area. It opens in the editor, with a quick tour." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appuyez sur %@ dans n’importe quelle app, ou cliquez sur Capturer une zone. La capture s’ouvre dans l’éditeur, avec une visite rapide."
+          }
+        }
+      }
+    },
+    "Prism" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prisme"
+          }
+        }
+      }
+    },
+    "Privacy" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confidentialité"
+          }
+        }
+      }
+    },
+    "Privacy & Security, in System Settings" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Confidentialité et sécurité, dans Réglages Système"
+          }
+        }
+      }
+    },
+    "Private Key" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clé privée"
+          }
+        }
+      }
+    },
+    "PRO" : {
+      "comment" : "Badge on menu items of tools that need a license",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PRO"
+          }
+        }
+      }
+    },
+    "Processed on this Mac" : {
+      "comment" : "Footnote of a tool result panel: the result never left the Mac",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traité sur ce Mac"
+          }
+        }
+      }
+    },
+    "QR Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code QR"
+          }
+        }
+      }
+    },
+    "QR code or barcode" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code QR ou code-barres"
+          }
+        }
+      }
+    },
+    "QR codes and barcodes" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "QR codes et codes-barres"
+          }
+        }
+      }
+    },
+    "Quality" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualité"
+          }
+        }
+      }
+    },
+    "Quality:" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Qualité :"
+          }
+        }
+      }
+    },
+    "Quit %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quitter %@"
+          }
+        }
+      }
+    },
+    "quit apps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "quitter les apps"
+          }
+        }
+      }
+    },
+    "Quit Clické" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Quitter Clické"
+          }
+        }
+      }
+    },
+    "Radial" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Radial"
+          }
+        }
+      }
+    },
+    "Radius" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rayon"
+          }
+        }
+      }
+    },
+    "Random Gradient" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dégradé aléatoire"
+          }
+        }
+      }
+    },
+    "Reading the text…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lecture du texte…"
+          }
+        }
+      }
+    },
+    "Reads QR codes and barcodes and copies what they contain" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lit les codes QR et les codes-barres, et copie leur contenu"
+          }
+        }
+      }
+    },
+    "Record shortcut" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Définir un raccourci"
+          }
+        }
+      }
+    },
+    "Recording" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saisie en cours"
+          }
+        }
+      }
+    },
+    "Recordings and other activities show in any case." : {
+      "comment" : "A description of how recordings and other activities show in the notch.",
+      "isCommentAutoGenerated" : true
+    },
+    "Recovery Phrase" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phrase de récupération"
+          }
+        }
+      }
+    },
+    "Redact" : {
+      "comment" : "Editor mode: hide sensitive information",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer"
+          }
+        }
+      }
+    },
+    "Redact…" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masquer…"
+          }
+        }
+      }
+    },
+    "Redo" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rétablir"
+          }
+        }
+      }
+    },
+    "Redo (⇧⌘Z)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rétablir (⇧⌘Z)"
+          }
+        }
+      }
+    },
+    "Reference" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Référence"
+          }
+        }
+      }
+    },
+    "Released under the MIT License" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Publié sous licence MIT"
+          }
+        }
+      }
+    },
+    "Remove" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer"
+          }
+        }
+      }
+    },
+    "Remove all marked areas" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer toutes les zones marquées"
+          }
+        }
+      }
+    },
+    "Remove Middle Color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer la couleur intermédiaire"
+          }
+        }
+      }
+    },
+    "Remove the middle color" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Retirer la couleur intermédiaire"
+          }
+        }
+      }
+    },
+    "Remove this area (the image keeps showing what it covers)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Supprimer cette zone (l’image continue d’afficher ce qu’elle recouvre)"
+          }
+        }
+      }
+    },
+    "Reset" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser"
+          }
+        }
+      }
+    },
+    "Reset Crop" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser le recadrage"
+          }
+        }
+      }
+    },
+    "Reset Effects" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser les effets"
+          }
+        }
+      }
+    },
+    "Reset Style" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser le style"
+          }
+        }
+      }
+    },
+    "Reset Transform" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réinitialiser la transformation"
+          }
+        }
+      }
+    },
+    "Restore Defaults" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglages par défaut"
+          }
+        }
+      }
+    },
+    "Restore the size, rotation and tilt" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rétablir la taille, la rotation et l’inclinaison"
+          }
+        }
+      }
+    },
+    "Result" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Résultat"
+          }
+        }
+      }
+    },
+    "Riso" : {
+      "comment" : "Name of a generated background (like a risograph print)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riso"
+          }
+        }
+      }
+    },
+    "Rose" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rose"
+          }
+        }
+      }
+    },
+    "Rotate 90° left" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faire pivoter de 90° vers la gauche"
+          }
+        }
+      }
+    },
+    "Rotate 90° right" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Faire pivoter de 90° vers la droite"
+          }
+        }
+      }
+    },
+    "Rotate Left" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation à gauche"
+          }
+        }
+      }
+    },
+    "Rotate Right" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation à droite"
+          }
+        }
+      }
+    },
+    "Rotation" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rotation"
+          }
+        }
+      }
+    },
+    "Run a tool on the selected image" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utiliser un outil sur l’image sélectionnée"
+          }
+        }
+      }
+    },
+    "Saturation" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saturation"
+          }
+        }
+      }
+    },
+    "Save" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer"
+          }
+        }
+      }
+    },
+    "Save Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer la capture d’écran"
+          }
+        }
+      }
+    },
+    "Save screenshots automatically" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer automatiquement les captures d’écran"
+          }
+        }
+      }
+    },
+    "Save the image (⌘S)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer l’image (⌘S)"
+          }
+        }
+      }
+    },
+    "Save the image as a file (⌘S)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer l’image dans un fichier (⌘S)"
+          }
+        }
+      }
+    },
+    "Save to" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer dans"
+          }
+        }
+      }
+    },
+    "Save to “%@”" : {
+      "comment" : "Preview menu: save to the folder chosen in Settings",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer dans « %@ »"
+          }
+        }
+      }
+    },
+    "Save…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrer…"
+          }
+        }
+      }
+    },
+    "Saved to “%@”" : {
+      "comment" : "Toast after saving a screenshot: folder name",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture enregistrée dans « %@ »"
+          }
+        }
+      }
+    },
+    "Scan QR Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scanner un code QR"
+          }
+        }
+      }
+    },
+    "Scan QR Code reads codes and links." : {
+      "comment" : "Welcome window",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "« Scanner un code QR » lit les codes et les liens."
+          }
+        }
+      }
+    },
+    "Screen & System Audio Recording" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrement de l’écran et de l’audio du système"
+          }
+        }
+      }
+    },
+    "Screen Capture" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture d’écran"
+          }
+        }
+      }
+    },
+    "Screen Recording" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enregistrement de l’écran"
+          }
+        }
+      }
+    },
+    "Screen Recording is allowed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’enregistrement de l’écran est autorisé."
+          }
+        }
+      }
+    },
+    "Screenshot" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture d’écran"
+          }
+        }
+      }
+    },
+    "Screenshot · %@" : {
+      "comment" : "Short title of the image open in the Studio's sidebar: when it was captured or opened",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture d’écran · %@"
+          }
+        }
+      }
+    },
+    "Screenshot preview" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aperçu de la capture d’écran"
+          }
+        }
+      }
+    },
+    "Screenshot taken. A preview is in the bottom-right corner of the screen." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Capture d’écran effectuée. Un aperçu s’affiche dans le coin inférieur droit de l’écran."
+          }
+        }
+      }
+    },
+    "Screenshots and recordings stay on this Mac so you can find them again. When this is off, they’re kept until Clické quits." : {
+      "comment" : "A description of the history setting.",
+      "isCommentAutoGenerated" : true
+    },
+    "Screenshots and recordings you take are kept here, on this Mac." : {
+      "comment" : "A description of the empty state when there are no captures.",
+      "isCommentAutoGenerated" : true
+    },
+    "Screenshots and recordings you take are kept here, on this Mac. Press %@ to capture an area." : {
+      "comment" : "A description of the empty state when there are no captures, with a call to action to capture. The argument is a keyboard shortcut.",
+      "isCommentAutoGenerated" : true
+    },
+    "Screenshots are only copied or saved, as set below." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les captures d’écran sont seulement copiées ou enregistrées, selon les réglages ci-dessous."
+          }
+        }
+      }
+    },
+    "Screenshots stay on this Mac so you can find them again. When this is off, they’re kept until Clické quits." : {
+      "comment" : "A description of the history setting.",
+      "isCommentAutoGenerated" : true
+    },
+    "Screenshots won’t be kept. Turn on “Copy to clipboard” or “Save screenshots automatically”." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les captures d’écran ne seront pas conservées. Activez « Copier dans le presse-papiers » ou « Enregistrer automatiquement les captures d’écran »."
+          }
+        }
+      }
+    },
+    "Screenshots you take are kept here, on this Mac." : {
+      "comment" : "A description of the empty state when there are no captures.",
+      "isCommentAutoGenerated" : true
+    },
+    "Screenshots you take are kept here, on this Mac. Press %@ to capture an area." : {
+      "comment" : "A description of the \"Capture Area\" button, for example, \"Press ⌘⌥⌘⌘⌘⌘⌘⌘⌘",
+      "isCommentAutoGenerated" : true
+    },
+    "Security" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sécurité"
+          }
+        }
+      }
+    },
+    "Select All" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout sélectionner"
+          }
+        }
+      }
+    },
+    "Select all the text found in the image (⌘A)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner tout le texte trouvé dans l’image (⌘A)"
+          }
+        }
+      }
+    },
+    "Select and copy text in the selected image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner et copier le texte de l’image sélectionnée"
+          }
+        }
+      }
+    },
+    "Select and copy text in the selected image (⇧⌘T)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner et copier le texte de l’image sélectionnée (⇧⌘T)"
+          }
+        }
+      }
+    },
+    "Select Text" : {
+      "comment" : "Toolbar toggle that shows Live Text on the selected image",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionner le texte"
+          }
+        }
+      }
+    },
+    "Select text in the image, then press ⌘C to copy it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sélectionnez du texte dans l’image, puis appuyez sur ⌘C pour le copier."
+          }
+        }
+      }
+    },
+    "select the next input source" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sélectionner la méthode de saisie suivante"
+          }
+        }
+      }
+    },
+    "select the previous input source" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "sélectionner la méthode de saisie précédente"
+          }
+        }
+      }
+    },
+    "Selected area" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zone sélectionnée"
+          }
+        }
+      }
+    },
+    "Send the image somewhere, or run a tool on the selected image" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Envoyer l’image ailleurs, ou lancer un outil sur l’image sélectionnée"
+          }
+        }
+      }
+    },
+    "Send the selected layer to the back" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer le calque sélectionné à l’arrière-plan"
+          }
+        }
+      }
+    },
+    "Send to Back" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Placer à l’arrière-plan"
+          }
+        }
+      }
+    },
+    "Sensitive Information" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Informations sensibles"
+          }
+        }
+      }
+    },
+    "Services" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Services"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglages"
+          }
+        }
+      }
+    },
+    "Settings…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réglages…"
+          }
+        }
+      }
+    },
+    "Shadow" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ombre"
+          }
+        }
+      }
+    },
+    "Shadow & Corners" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ombre et coins"
+          }
+        }
+      }
+    },
+    "Share" : {
+      "comment" : "Tools menu section: tools that send the image somewhere",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partager"
+          }
+        }
+      }
+    },
+    "Short link: the destination is unknown until it’s opened." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lien raccourci : la destination reste inconnue tant qu’il n’est pas ouvert."
+          }
+        }
+      }
+    },
+    "Shortcut %@ Is Used by Another App" : {
+      "comment" : "Toast: a capture shortcut is already taken by another app",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le raccourci %@ est utilisé par une autre app"
+          }
+        }
+      }
+    },
+    "Shortcut %@ Isn’t Available" : {
+      "comment" : "Toast: macOS refused to register a capture shortcut",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le raccourci %@ n’est pas disponible"
+          }
+        }
+      }
+    },
+    "Shortcut becomes active when this tool is unlocked." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le raccourci sera actif une fois cet outil déverrouillé."
+          }
+        }
+      }
+    },
+    "Shortcuts" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raccourcis"
+          }
+        }
+      }
+    },
+    "Shortcuts %@ Aren’t Available" : {
+      "comment" : "Toast: several capture shortcuts couldn’t be registered (list of shortcuts)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les raccourcis %@ ne sont pas disponibles"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher"
+          }
+        }
+      }
+    },
+    "Show All" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout afficher"
+          }
+        }
+      }
+    },
+    "Show at Top Level" : {
+      "comment" : "Tools settings: the tool is at the top level of the status menu",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher au premier niveau"
+          }
+        }
+      }
+    },
+    "Show Editor" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l’éditeur"
+          }
+        }
+      }
+    },
+    "show emoji and symbols" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "afficher Emoji et symboles"
+          }
+        }
+      }
+    },
+    "Show icon in Dock" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l’icône dans le Dock"
+          }
+        }
+      }
+    },
+    "Show in Finder" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher dans le Finder"
+          }
+        }
+      }
+    },
+    "Show in Maps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher dans Plans"
+          }
+        }
+      }
+    },
+    "Show in More Tools" : {
+      "comment" : "Tools settings: the tool is in the status menu's More Tools submenu",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher dans Autres outils"
+          }
+        }
+      }
+    },
+    "Show Inspector" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l’inspecteur"
+          }
+        }
+      }
+    },
+    "Show Less" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher moins"
+          }
+        }
+      }
+    },
+    "Show or hide the inspector (⌥⌘I)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher ou masquer l’inspecteur (⌥⌘I)"
+          }
+        }
+      }
+    },
+    "Show Preview" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l’aperçu"
+          }
+        }
+      }
+    },
+    "show Spotlight" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "afficher Spotlight"
+          }
+        }
+      }
+    },
+    "show the Finder search window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "afficher la fenêtre de recherche du Finder"
+          }
+        }
+      }
+    },
+    "Show the inspector (⌥⌘I)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Afficher l’inspecteur (⌥⌘I)"
+          }
+        }
+      }
+    },
+    "show the screenshot and recording options" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "afficher les options de capture d’écran et d’enregistrement"
+          }
+        }
+      }
+    },
+    "Show the whole image again" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réafficher l’image entière"
+          }
+        }
+      }
+    },
+    "Shows a floating preview with quick actions." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affiche un aperçu flottant avec des actions rapides."
+          }
+        }
+      }
+    },
+    "Shows a preview with quick actions." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affiche un aperçu avec des actions rapides."
+          }
+        }
+      }
+    },
+    "Shows what’s included" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Affiche ce qui est inclus"
+          }
+        }
+      }
+    },
+    "Sidebar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre latérale"
+          }
+        }
+      }
+    },
+    "Silk" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Soie"
+          }
+        }
+      }
+    },
+    "Single Line" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Une seule ligne"
+          }
+        }
+      }
+    },
+    "Size" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Taille"
+          }
+        }
+      }
+    },
+    "Solid" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plein"
+          }
+        }
+      }
+    },
+    "Some Files Couldn’t Be Opened" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’ouvrir certains fichiers"
+          }
+        }
+      }
+    },
+    "Sound" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Son"
+          }
+        }
+      }
+    },
+    "Sounds" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sons"
+          }
+        }
+      }
+    },
+    "Spotlight" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Projecteur"
+          }
+        }
+      }
+    },
+    "Starts" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Début"
+          }
+        }
+      }
+    },
+    "Status" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statut"
+          }
+        }
+      }
+    },
+    "Step %lld of %lld" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Étape %lld sur %lld"
+          }
+        }
+      }
+    },
+    "Stop selecting text (Esc)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Arrêter la sélection du texte (Échap)"
+          }
+        }
+      }
+    },
+    "Strength" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intensité"
+          }
+        }
+      }
+    },
+    "Style" : {
+      "comment" : "Editor mode: background, frame, shadow and canvas size",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style"
+          }
+        }
+      }
+    },
+    "Style adds a background and a frame. The other modes annotate, crop, hide what’s private or copy the text." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style ajoute un fond et un cadre. Les autres modes annotent, recadrent, masquent ce qui est privé ou copient le texte."
+          }
+        }
+      }
+    },
+    "Style for new areas and the selected area" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Style des nouvelles zones et de la zone sélectionnée"
+          }
+        }
+      }
+    },
+    "Subject" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Objet"
+          }
+        }
+      }
+    },
+    "Sunset" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coucher de soleil"
+          }
+        }
+      }
+    },
+    "switch between apps" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "passer d’une app à l’autre"
+          }
+        }
+      }
+    },
+    "Switch between landscape and portrait" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basculer entre paysage et portrait"
+          }
+        }
+      }
+    },
+    "Switch Orientation" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Changer d’orientation"
+          }
+        }
+      }
+    },
+    "System Language (%@)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langue du système (%@)"
+          }
+        }
+      }
+    },
+    "Take a Screenshot First" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prenez d’abord une capture d’écran"
+          }
+        }
+      }
+    },
+    "take a screenshot of an area" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prendre une capture d’écran d’une zone"
+          }
+        }
+      }
+    },
+    "take a screenshot of the screen" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prendre une capture de l’écran entier"
+          }
+        }
+      }
+    },
+    "take a screenshot of the Touch Bar" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "prendre une capture d’écran de la Touch Bar"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "comment" : "Editor mode: select and copy the text of the image (Live Text)",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte"
+          }
+        }
+      }
+    },
+    "Text Found" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Texte trouvé"
+          }
+        }
+      }
+    },
+    "Text Message" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SMS"
+          }
+        }
+      }
+    },
+    "The areas you marked won’t be applied." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les zones que vous avez marquées ne seront pas masquées."
+          }
+        }
+      }
+    },
+    "The background, the frame and the size of the image: everything is in this panel." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le fond, le cadre et la taille de l’image : tout se règle dans ce panneau."
+          }
+        }
+      }
+    },
+    "The capture tool couldn’t be started (%@)." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lancer l’outil de capture (%@)."
+          }
+        }
+      }
+    },
+    "The capture tool failed (code %d)." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’outil de capture a échoué (code %d)."
+          }
+        }
+      }
+    },
+    "The captured image couldn’t be read." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lire l’image capturée."
+          }
+        }
+      }
+    },
+    "The clipboard didn’t accept the image." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le presse-papiers n’a pas accepté l’image."
+          }
+        }
+      }
+    },
+    "The file isn’t an image Clické can open." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce fichier n’est pas une image que Clické peut ouvrir."
+          }
+        }
+      }
+    },
+    "The image changed while you were marking it. Cancel, then redact it again." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’image a été modifiée pendant que vous y marquiez des zones. Annulez, puis recommencez le masquage."
+          }
+        }
+      }
+    },
+    "The image couldn’t be added." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’image n’a pas pu être ajoutée."
+          }
+        }
+      }
+    },
+    "The image couldn’t be copied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de copier l’image."
+          }
+        }
+      }
+    },
+    "The image couldn’t be read." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lire l’image."
+          }
+        }
+      }
+    },
+    "The image couldn’t be rendered." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de générer l’image."
+          }
+        }
+      }
+    },
+    "The image couldn’t be saved." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’enregistrer l’image."
+          }
+        }
+      }
+    },
+    "The image couldn’t be shared." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de partager l’image."
+          }
+        }
+      }
+    },
+    "The image keeps a transparent background. JPEG files use white instead." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "L’image conserve un arrière-plan transparent. Les fichiers JPEG utilisent du blanc à la place."
+          }
+        }
+      }
+    },
+    "The Layer Changed While the Tool Was Running" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque a été modifié pendant l’exécution de l’outil"
+          }
+        }
+      }
+    },
+    "The Layer Was Deleted While the Tool Was Running" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le calque a été supprimé pendant l’exécution de l’outil"
+          }
+        }
+      }
+    },
+    "The login item couldn’t be changed. You can change it later in Settings." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de modifier le lancement à l’ouverture de session. Vous pourrez le modifier plus tard dans les réglages."
+          }
+        }
+      }
+    },
+    "The marked areas are hidden when you leave Redact." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les zones marquées sont masquées lorsque vous quittez le mode Masquer."
+          }
+        }
+      }
+    },
+    "The permission, your shortcuts and a first screenshot, step by step." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "La permission, vos raccourcis et une première capture, pas à pas."
+          }
+        }
+      }
+    },
+    "The redaction couldn’t be applied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le masquage n’a pas pu être appliqué."
+          }
+        }
+      }
+    },
+    "The result couldn’t be applied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’appliquer le résultat."
+          }
+        }
+      }
+    },
+    "The Text Couldn’t Be Read" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de lire le texte"
+          }
+        }
+      }
+    },
+    "This image is too large to edit." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette image est trop grande pour être modifiée."
+          }
+        }
+      }
+    },
+    "This image is too large to export." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette image est trop grande pour être exportée."
+          }
+        }
+      }
+    },
+    "This kind of link can only be copied." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce type de lien peut uniquement être copié."
+          }
+        }
+      }
+    },
+    "This link contains a token, key or password. It’s copied without being kept by clipboard managers." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce lien contient un jeton, une clé ou un mot de passe. Il est copié sans être conservé par les gestionnaires de presse-papiers."
+          }
+        }
+      }
+    },
+    "This Link Isn’t Supported" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ce lien n’est pas pris en charge"
+          }
+        }
+      }
+    },
+    "This tool isn’t available in this version of Clické." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cet outil n’est pas disponible dans cette version de Clické."
+          }
+        }
+      }
+    },
+    "This version of Clické is signed by its developer and notarized by Apple, so macOS treats it as a new app. Your settings and shortcuts were kept." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette version de Clické est signée par son développeur et notarisée par Apple ; macOS la considère donc comme une nouvelle app. Vos réglages et raccourcis ont été conservés."
+          }
+        }
+      }
+    },
+    "Tide" : {
+      "comment" : "Name of a generated background",
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marée"
+          }
+        }
+      }
+    },
+    "Title bar" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Barre de titre"
+          }
+        }
+      }
+    },
+    "Tool status" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "État de l’outil"
+          }
+        }
+      }
+    },
+    "Tools" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Outils"
+          }
+        }
+      }
+    },
+    "Tools in More Tools or not shown in the menu bar stay available in the preview and the editor." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les outils placés dans « Autres outils » ou non affichés dans la barre des menus restent disponibles dans l’aperçu et dans l’éditeur."
+          }
+        }
+      }
+    },
+    "Tools work on any screenshot from the preview and the editor." : {
+      "comment" : "Welcome window",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les outils fonctionnent sur n’importe quelle capture d’écran, depuis l’aperçu et l’éditeur."
+          }
+        }
+      }
+    },
+    "Transform" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transformation"
+          }
+        }
+      }
+    },
+    "Translate to" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traduire en"
+          }
+        }
+      }
+    },
+    "Transparent" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Transparent"
+          }
+        }
+      }
+    },
+    "Tropic" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tropiques"
+          }
+        }
+      }
+    },
+    "Turn on Clické in System Settings so it can capture your screen. macOS may ask you to quit and reopen it." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez Clické dans Réglages Système pour qu’il puisse capturer votre écran. macOS peut vous demander de le quitter puis de le rouvrir."
+          }
+        }
+      }
+    },
+    "Twilight" : {
+      "comment" : "Name of a generated background",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crépuscule"
+          }
+        }
+      }
+    },
+    "Two-factor authentication" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Identification à deux facteurs"
+          }
+        }
+      }
+    },
+    "Two-Factor Setup Code" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Code de configuration à deux facteurs"
+          }
+        }
+      }
+    },
+    "Type shortcut…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tapez le raccourci…"
+          }
+        }
+      }
+    },
+    "Unavailable" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Indisponible"
+          }
+        }
+      }
+    },
+    "Understand" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Comprendre"
+          }
+        }
+      }
+    },
+    "Undo" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler"
+          }
+        }
+      }
+    },
+    "Undo (⌘Z)" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Annuler (⌘Z)"
+          }
+        }
+      }
+    },
+    "Unnamed Network" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réseau sans nom"
+          }
+        }
+      }
+    },
+    "Update Available…" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mise à jour disponible…"
+          }
+        }
+      }
+    },
+    "Updates" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mises à jour"
+          }
+        }
+      }
+    },
+    "Use an image file as the background" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utiliser un fichier image comme arrière-plan"
+          }
+        }
+      }
+    },
+    "Use Anyway" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utiliser quand même"
+          }
+        }
+      }
+    },
+    "Uses the last screenshot" : {
+      "comment" : "Subtitle of a Tools menu item: the tool runs on the last screenshot",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilise la dernière capture"
+          }
+        }
+      }
+    },
+    "Uses your current wallpaper. Wallpapers may be protected by copyright: check before publishing." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utilise votre fond d’écran actuel. Les fonds d’écran peuvent être protégés par le droit d’auteur : vérifiez avant de publier."
+          }
+        }
+      }
+    },
+    "Vertical tilt" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inclinaison verticale"
+          }
+        }
+      }
+    },
+    "Vertical Tilt" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inclinaison verticale"
+          }
+        }
+      }
+    },
+    "View" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Présentation"
+          }
+        }
+      }
+    },
+    "Vivid" : {
+      "comment" : "A collection of generated backgrounds",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vif"
+          }
+        }
+      }
+    },
+    "Volume" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volume"
+          }
+        }
+      }
+    },
+    "Wallpapers installed with macOS. They may be protected by copyright: check before publishing." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fonds d’écran installés avec macOS. Ils peuvent être protégés par le droit d’auteur : vérifiez avant de publier."
+          }
+        }
+      }
+    },
+    "Website" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Site web"
+          }
+        }
+      }
+    },
+    "Welcome Guide" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guide de bienvenue"
+          }
+        }
+      }
+    },
+    "Welcome to Clické" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenue dans Clické"
+          }
+        }
+      }
+    },
+    "Welcome to Clické 2" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bienvenue dans Clické 2"
+          }
+        }
+      }
+    },
+    "White" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blanc"
+          }
+        }
+      }
+    },
+    "White fill" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Remplissage blanc"
+          }
+        }
+      }
+    },
+    "Wi-Fi Network" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réseau Wi-Fi"
+          }
+        }
+      }
+    },
+    "Width" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Épaisseur"
+          }
+        }
+      }
+    },
+    "Window" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fenêtre"
+          }
+        }
+      }
+    },
+    "You’re All Set" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tout est prêt"
+          }
+        }
+      }
+    },
+    "Your changes will be lost if you don’t save or copy them." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vos modifications seront perdues si vous ne les enregistrez pas ou ne les copiez pas."
+          }
+        }
+      }
+    },
+    "Your current wallpaper can’t be used. Choose an image instead." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible d’utiliser votre fond d’écran actuel. Choisissez plutôt une image."
+          }
+        }
+      }
+    },
+    "Your screenshot wasn’t changed." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre capture d’écran n’a pas été modifiée."
+          }
+        }
+      }
+    },
+    "Your screenshot wasn’t changed. Try again, or cancel." : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Votre capture d’écran n’a pas été modifiée. Réessayez ou annulez."
+          }
+        }
+      }
+    },
+    "Your Turn" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "À vous"
+          }
+        }
+      }
+    },
+    "Zoom" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom"
+          }
+        }
+      }
+    },
+    "Zoom in" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrandir"
+          }
+        }
+      }
+    },
+    "Zoom In" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrandir"
+          }
+        }
+      }
+    },
+    "Zoom in (⌘+)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Agrandir (⌘+)"
+          }
+        }
+      }
+    },
+    "Zoom out" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zoom arrière"
+          }
+        }
+      }
+    },
+    "Zoom Out" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire"
+          }
+        }
+      }
+    },
+    "Zoom out (⌘−)" : {
+      "extractionState" : "stale",
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire (⌘−)"
+          }
+        }
+      }
+    },
+    "Zoom to Fit" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Adapter à la fenêtre"
+          }
+        }
+      }
+    },
+    "Check for updates automatically?" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher automatiquement les mises à jour ?"
+          }
+        }
+      }
+    },
+    "Should Clické automatically check for updates? You can always check for updates manually from the Clické menu." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické doit-il rechercher automatiquement les mises à jour ? Vous pourrez toujours les rechercher vous-même depuis le menu de Clické."
+          }
+        }
+      }
+    },
+    "Check Automatically" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rechercher automatiquement"
+          }
+        }
+      }
+    },
+    "Don’t Check" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ne pas rechercher"
+          }
+        }
+      }
+    },
+    "You’re up to date" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické est à jour"
+          }
+        }
+      }
+    },
+    "Couldn’t check for updates. %@" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Impossible de rechercher les mises à jour. %@"
+          }
+        }
+      }
+    },
+    "Clické %@ is available" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clické %@ est disponible"
+          }
+        }
+      }
+    },
+    "You have Clické %@. Its release page has what’s new and the download." : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous avez Clické %@. Sa page de version présente les nouveautés et le téléchargement."
+          }
+        }
+      }
+    },
+    "Open Release Page" : {
+      "localizations" : {
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ouvrir la page de la version"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

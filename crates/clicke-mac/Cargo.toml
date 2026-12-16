@@ -1,0 +1,28 @@
+[package]
+name = "clicke-mac"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clické's macOS services through objc2: preferences, capture, pasteboard, Vision, files."
+
+[dependencies]
+clicke-core = { path = "../clicke-core" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6"
+block2 = "0.6"
+objc2-core-foundation = { version = "0.3", features = ["std", "CFPreferences", "CFData", "CFNumber", "CFString", "CFBase", "CFDictionary", "CFURL", "CFArray", "CFCGTypes", "CFAttributedString", "CFPropertyList", "CFError"] }
+objc2-foundation = { version = "0.3", features = ["std", "NSBundle", "NSString", "NSData", "NSArray", "NSURL", "NSDictionary", "NSValue", "NSObject", "NSGeometry", "NSError", "NSFileManager", "NSProcessInfo", "NSRegularExpression", "NSTextCheckingResult", "NSRange", "NSPathUtilities", "NSDate", "NSCalendar", "NSDateFormatter", "NSFormatter", "NSTimeZone", "NSLocale", "NSUUID", "NSNotification", "NSOperation", "NSURLSession", "NSURLRequest", "NSURLResponse", "NSURLError", "block2"] }
+objc2-core-graphics = { version = "0.3", features = ["std", "CGImage", "CGContext", "CGBitmapContext", "CGColorSpace", "CGDataProvider", "CGGeometry", "CGWindow", "CGWindowLevel", "CGDirectDisplay", "CGDisplayConfiguration", "CGEvent", "CGEventTypes", "CGRemoteOperation", "CGPath", "CGFont", "objc2"] }
+objc2-image-io = { version = "0.3", features = ["std", "CGImageSource", "CGImageDestination", "CGImageProperties", "objc2-core-graphics", "CGImageMetadata"] }
+objc2-app-kit = { version = "0.3", features = ["std", "NSPasteboard", "NSPasteboardItem", "NSImage", "NSApplication", "NSWorkspace", "NSRunningApplication", "NSScreen", "NSEvent", "NSSound", "NSGraphics", "NSAccessibility", "NSWindow", "NSResponder", "objc2-core-foundation", "block2", "NSSharingService", "NSView", "NSFont", "NSFontDescriptor", "NSStringDrawing", "NSAttributedString"] }
+objc2-screen-capture-kit = { version = "0.3", default-features = false, features = ["std", "SCScreenshotManager", "SCShareableContent", "SCStream", "block2", "objc2-core-graphics", "objc2-core-foundation", "libc"] }
+libc = "0.2"
+objc2-uniform-type-identifiers = { version = "0.3", features = ["std", "UTType", "UTCoreTypes"] }
+objc2-vision = { version = "0.3", default-features = false, features = ["std", "objc2-core-graphics", "objc2-core-foundation", "VNRequest", "VNRequestHandler", "VNObservation", "VNRecognizeTextRequest", "VNDetectTextRectanglesRequest", "VNDetectBarcodesRequest", "VNDetectFaceRectanglesRequest", "VNGenerateAttentionBasedSaliencyImageRequest", "VNGenerateObjectnessBasedSaliencyImageRequest", "VNTypes", "VNUtils", "VNGeometry", "VNError", "objc2-core-ml"] }
+objc2-core-ml = { version = "0.3", default-features = false, features = ["std", "MLComputeDeviceProtocol", "MLCPUComputeDevice"] }
+objc2-core-text = { version = "0.3", default-features = false, features = ["std", "CTFont", "CTLine", "CTStringAttributes", "CTRun", "CTFontDescriptor", "CTFontTraits", "CTFontManager", "objc2-core-graphics"] }
+objc2-natural-language = { version = "0.3", default-features = false, features = ["std", "NLTagger", "NLTagScheme", "NLTokenizer", "NLLanguage", "NLLanguageRecognizer", "block2"] }
+
+[lints]
+workspace = true

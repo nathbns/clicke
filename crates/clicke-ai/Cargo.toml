@@ -1,0 +1,15 @@
+[package]
+name = "clicke-ai"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Clické's language models: Ollama on this Mac, Claude with the user's key, Apple Intelligence (FoundationModels, through a Swift shim)."
+build = "build.rs"
+
+[dependencies]
+clicke-core = { workspace = true }
+clicke-mac = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true

@@ -12,112 +12,82 @@
 ### Prerequisites
 
 - macOS 26.1 or later
-- Xcode 26 or later
-- Git
+- Xcode 26 command line tools
+- [rustup](https://rustup.rs): the toolchain pinned in `rust-toolchain.toml` installs itself
 
 ### Getting Started
 
-1. Fork the repository on GitHub
-
-2. Clone your fork:
+1. Fork the repository on GitHub, then clone your fork:
    ```bash
    git clone https://github.com/YOUR_USERNAME/clicke.git
    cd clicke
    ```
 
-3. Open in Xcode:
+2. Run the tests:
    ```bash
-   open clické.xcodeproj
+   cargo test -p clicke-core -p clicke-mac -p clicke-ai -p clicke
    ```
 
-4. Build and run with Command + R
+3. Build the app and open it:
+   ```bash
+   scripts/bundle.sh --debug
+   open "build/bundle/Clické Dev.app"
+   ```
+
+The development app has its own bundle identifier, preferences and history, so it never touches
+an installed Clické.
 
 ## Code Guidelines
 
-### Swift Style
-
-- Follow Swift API Design Guidelines
-- Use meaningful variable and function names
-- Keep functions small and focused
-- Add comments for complex logic
-
-### SwiftUI and AppKit
-
-- Use `@State` for local view state and `@Observable` models for shared state
-- Extract reusable views into separate structs
-- Prefer system controls, SF Symbols and system colors so the app follows light/dark mode and accessibility settings
-- Use plain `import X` (the project enables member import visibility; mixing `internal import` and `import` for the same module breaks the build)
-- User-facing strings are plain English literals (SwiftUI) or `String(localized:)` (AppKit), never keys like `"settings.title"`
+- `clicke-core` holds the model and stays free of macOS: put logic there, with unit tests.
+- `clicke-mac` wraps the macOS APIs (through `objc2`); `clicke` is the UI, built with
+  [Rune](https://github.com/anomalyco/rune).
+- `cargo build` must stay free of warnings.
+- User-facing strings are English literals passed through `tr("…")`; the French catalog
+  translates them.
+- Keep motion sober and the Studio's layout fixed: the inspector stays docked, the canvas fits
+  the window.
+- Headless snapshots help check a UI change without a screen:
+  `target/debug/clicke --snap out.png --scene <name> --theme dark --scale 2`.
 
 ### Project Structure
 
 ```
-clické/
-├── Capture/         Screen capture, floating preview
-├── Coordinator/     App delegate, editor window
-├── Extensions/      Swift extensions
-├── Features/        Feature modules (Editor, Redaction, Settings)
-├── Managers/        Hotkeys, menus, toasts
-├── Models/          Data models
-├── Services/        Image loading, encoding, clipboard
-├── View/            Root views
-└── ViewModel/       View models
+crates/
+├── clicke-core/   Platform-free model: settings, styles, documents, annotations, redaction,
+│                  templates, history index, island state
+├── clicke-mac/    macOS services: capture, Vision, pasteboard, preferences…
+├── clicke-ai/     Words for templates: Apple Intelligence, Ollama, Claude
+└── clicke/        The app: windows, overlays, Studio, Settings, notch, history
+scripts/           App bundle and signing
 ```
 
 ### Commit Messages
 
-Use clear, descriptive commit messages:
-
-```
-feat: Add new gradient preset
-fix: Resolve slider lag on noise adjustment
-docs: Update README with build instructions
-refactor: Extract noise generation to separate struct
-```
-
-Prefixes:
-- `feat:` New feature
-- `fix:` Bug fix
-- `docs:` Documentation
-- `refactor:` Code refactoring
-- `test:` Tests
-- `chore:` Maintenance
+Use clear, descriptive commit messages that say what changes for the user, for example
+"Redact: blur keeps the image's edges".
 
 ## Pull Request Process
 
-1. Create a branch for your feature:
+1. Create a branch for your change:
    ```bash
-   git checkout -b feature/your-feature
+   git checkout -b your-change
    ```
-
-2. Make your changes and test thoroughly
-
-3. Commit your changes:
-   ```bash
-   git commit -m "feat: Add your feature"
-   ```
-
-4. Push to your fork:
-   ```bash
-   git push origin feature/your-feature
-   ```
-
-5. Open a Pull Request on GitHub
+2. Make your changes, run the tests and try the app.
+3. Push to your fork and open a pull request on GitHub.
 
 ### PR Checklist
 
-- Code follows project style guidelines
-- App builds without warnings
-- Feature has been tested on macOS
+- Tests pass and the build has no warnings
+- The change has been tried in the app on macOS
 - Documentation updated if needed
-- Commit messages are clear
 
 ## Reporting Issues
 
 ### Bug Reports
 
 Include:
-- macOS version
+- macOS version and Clické version
 - Steps to reproduce
 - Expected vs actual behavior
 - Screenshots if applicable
@@ -128,15 +98,6 @@ Include:
 - Use case description
 - Expected behavior
 - Mockups if possible
-
-## Testing
-
-Before submitting a PR:
-
-1. Build the app (Command + B)
-2. Run the app (Command + R)
-3. Test the specific feature you changed
-4. Test related features for regressions
 
 ## License
 
