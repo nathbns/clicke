@@ -167,6 +167,10 @@ fn empty_shelf(v: &IslandView, palette: Palette) -> El {
         )
 }
 
+/// The space between a card's edge and its thumbnail: room for the thumbnail to lean in, and
+/// concentric corners.
+const THUMBNAIL_INSET: f64 = 3.0;
+
 /// A recent capture: its thumbnail; hovering brings out Copy · Edit · More and names it in the
 /// strip; a click shows it in Quick Look; dragging drops a copy elsewhere; More and a right-click
 /// list everything.
@@ -176,8 +180,14 @@ fn shelf_card(v: &IslandView, item: &ShelfItem, palette: Palette, reduce_motion:
     let id = item.id.clone();
     let mut thumbnail = el().w_full().h_full().fill(style::plate()).center();
     thumbnail = match &item.thumbnail {
+        // Rounded itself, a little inside the card: letterboxed, its corners would otherwise
+        // show square against the card's (and still when it leans in under the pointer).
         Some(pixels) => thumbnail.child(
-            el().w_full().h_full().pixels_fit(pixels, SurfaceFit::Fit).scale(if hovered && !reduce_motion { 1.04 } else { 1.0 }).motion(style::spring(0.4, 0.85)),
+            el().size((size.width - 2.0 * THUMBNAIL_INSET) as f32, (size.height - 2.0 * THUMBNAIL_INSET) as f32)
+                .radius((IslandLayout::SHELF_CORNER_RADIUS - THUMBNAIL_INSET) as f32)
+                .pixels_fit(pixels, SurfaceFit::Fit)
+                .scale(if hovered && !reduce_motion { 1.04 } else { 1.0 })
+                .motion(style::spring(0.4, 0.85)),
         ),
         None => thumbnail.child(icon(glyph("photo"), 24.0).color(palette.tertiary())),
     };

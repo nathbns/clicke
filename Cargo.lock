@@ -556,7 +556,7 @@ checksum = "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
 
 [[package]]
 name = "clicke"
-version = "4.0.0"
+version = "4.0.1"
 dependencies = [
  "clicke-ai",
  "clicke-core",
@@ -570,7 +570,7 @@ dependencies = [
 
 [[package]]
 name = "clicke-ai"
-version = "4.0.0"
+version = "4.0.1"
 dependencies = [
  "clicke-core",
  "clicke-mac",
@@ -579,7 +579,7 @@ dependencies = [
 
 [[package]]
 name = "clicke-core"
-version = "4.0.0"
+version = "4.0.1"
 dependencies = [
  "regex",
  "serde",
@@ -590,7 +590,7 @@ dependencies = [
 
 [[package]]
 name = "clicke-mac"
-version = "4.0.0"
+version = "4.0.1"
 dependencies = [
  "block2 0.6.2",
  "clicke-core",
@@ -798,6 +798,7 @@ checksum = "1e0e367e4e7da84520dedcac1901e4da967309406d1e51017ae1abfb97adbd38"
 dependencies = [
  "bitflags 2.13.2",
  "block2 0.6.2",
+ "libc",
  "objc2 0.6.5",
 ]
 
@@ -2826,6 +2827,29 @@ dependencies = [
 ]
 
 [[package]]
+name = "rfd"
+version = "0.17.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "20dafead71c16a34e1ff357ddefc8afc11e7d51d6d2b9fbd07eaa48e3e540220"
+dependencies = [
+ "block2 0.6.2",
+ "dispatch2",
+ "js-sys",
+ "libc",
+ "log",
+ "objc2 0.6.5",
+ "objc2-app-kit 0.3.2",
+ "objc2-core-foundation",
+ "objc2-foundation 0.3.2",
+ "percent-encoding",
+ "raw-window-handle",
+ "wasm-bindgen",
+ "wasm-bindgen-futures",
+ "web-sys",
+ "windows-sys 0.61.2",
+]
+
+[[package]]
 name = "rgb"
 version = "0.8.53"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2876,6 +2900,7 @@ dependencies = [
  "pollster",
  "procwatch",
  "raw-window-handle",
+ "rfd",
  "rune-accesskit-macos",
  "rune-accesskit-unix",
  "rune-accesskit-windows",

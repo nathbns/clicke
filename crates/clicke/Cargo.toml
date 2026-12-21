@@ -6,7 +6,9 @@ license.workspace = true
 description = "Clické: screenshots, made beautiful. The Rune app."
 
 [dependencies]
-rune = { workspace = true }
+# The Open, Save and folder panels (NSOpenPanel, NSSavePanel): without them every file dialog
+# answers with an error at once.
+rune = { workspace = true, features = ["native-file-dialog"] }
 rune-kit = { workspace = true }
 rune-theme-opencode = { workspace = true }
 clicke-core = { workspace = true }

@@ -6,7 +6,7 @@ default-members = ["crates/clicke"]
 [workspace.package]
 edition = "2024"
 license = "GPL-3.0-or-later"
-version = "4.0.0"
+version = "4.0.1"
 
 # Rune is pre-release: every Rune line (dependency and patches) is pinned to the same `dev` rev.
 # To bump: read `git show <rev>:Cargo.toml` in Rune and align this list with its [patch.crates-io].
